@@ -1,0 +1,408 @@
+$date
+	Sat Dec  5 17:47:10 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module control_unit_tb $end
+$var wire 1 ! reg_write $end
+$var wire 1 " mem_write $end
+$var wire 1 # mem_to_reg $end
+$var wire 1 $ mem_read $end
+$var wire 1 % jump $end
+$var wire 1 & branch $end
+$var wire 1 ' alu_src $end
+$var wire 4 ( alu_control [3:0] $end
+$var parameter 4 ) ADD $end
+$var parameter 4 * AND_ $end
+$var parameter 4 + OR_ $end
+$var parameter 4 , SLL $end
+$var parameter 4 - SLT $end
+$var parameter 4 . SLTU $end
+$var parameter 4 / SRA $end
+$var parameter 4 0 SRL $end
+$var parameter 4 1 SUB $end
+$var parameter 4 2 XOR_ $end
+$var reg 3 3 funct3 [2:0] $end
+$var reg 7 4 funct7 [6:0] $end
+$var reg 7 5 opcode [6:0] $end
+$var integer 32 6 pass_count [31:0] $end
+$var integer 32 7 total_count [31:0] $end
+$scope module dut $end
+$var wire 3 8 funct3 [2:0] $end
+$var wire 7 9 funct7 [6:0] $end
+$var wire 7 : opcode [6:0] $end
+$var parameter 4 ; ADD $end
+$var parameter 4 < AND_ $end
+$var parameter 7 = OP_AUIPC $end
+$var parameter 7 > OP_BRANCH $end
+$var parameter 7 ? OP_ITYPE $end
+$var parameter 7 @ OP_JAL $end
+$var parameter 7 A OP_JALR $end
+$var parameter 7 B OP_LOAD $end
+$var parameter 7 C OP_LUI $end
+$var parameter 7 D OP_RTYPE $end
+$var parameter 7 E OP_STORE $end
+$var parameter 4 F OR_ $end
+$var parameter 4 G SLL $end
+$var parameter 4 H SLT $end
+$var parameter 4 I SLTU $end
+$var parameter 4 J SRA $end
+$var parameter 4 K SRL $end
+$var parameter 4 L SUB $end
+$var parameter 4 M XOR_ $end
+$var reg 4 N alu_control [3:0] $end
+$var reg 1 ' alu_src $end
+$var reg 1 & branch $end
+$var reg 1 % jump $end
+$var reg 1 $ mem_read $end
+$var reg 1 # mem_to_reg $end
+$var reg 1 " mem_write $end
+$var reg 1 ! reg_write $end
+$upscope $end
+$scope task check_result $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100 M
+b1 L
+b110 K
+b111 J
+b1001 I
+b1000 H
+b101 G
+b11 F
+b100011 E
+b110011 D
+b110111 C
+b11 B
+b1100111 A
+b1101111 @
+b10011 ?
+b1100011 >
+b10111 =
+b10 <
+b0 ;
+b100 2
+b1 1
+b110 0
+b111 /
+b1001 .
+b1000 -
+b101 ,
+b11 +
+b10 *
+b0 )
+$end
+#0
+$dumpvars
+b0 N
+b110011 :
+b0 9
+b0 8
+b0 7
+b0 6
+b110011 5
+b0 4
+b0 3
+b0 (
+0'
+0&
+0%
+0$
+0#
+0"
+1!
+$end
+#10000
+b1 (
+b1 N
+1!
+b100000 4
+b100000 9
+b1 6
+b1 7
+#20000
+b10 (
+b10 N
+1!
+b111 3
+b111 8
+b0 4
+b0 9
+b10 6
+b10 7
+#30000
+b11 (
+b11 N
+1!
+b110 3
+b110 8
+b11 6
+b11 7
+#40000
+b100 (
+b100 N
+1!
+b100 3
+b100 8
+b100 6
+b100 7
+#50000
+b101 (
+b101 N
+1!
+b1 3
+b1 8
+b101 6
+b101 7
+#60000
+b110 (
+b110 N
+1!
+b101 3
+b101 8
+b110 6
+b110 7
+#70000
+b111 (
+b111 N
+1!
+b100000 4
+b100000 9
+b111 6
+b111 7
+#80000
+b1000 (
+b1000 N
+1!
+b10 3
+b10 8
+b0 4
+b0 9
+b1000 6
+b1000 7
+#90000
+b1001 (
+b1001 N
+1!
+b11 3
+b11 8
+b1001 6
+b1001 7
+#100000
+b0 (
+b0 N
+0!
+b0 3
+b0 8
+b1 4
+b1 9
+b1010 6
+b1010 7
+#110000
+1!
+1'
+b0 4
+b0 9
+b10011 5
+b10011 :
+b1011 6
+b1011 7
+#120000
+b10 (
+b10 N
+1'
+1!
+b111 3
+b111 8
+b1100 6
+b1100 7
+#130000
+b101 (
+b101 N
+1'
+1!
+b1 3
+b1 8
+b1101 6
+b1101 7
+#140000
+b110 (
+b110 N
+1'
+1!
+b101 3
+b101 8
+b1110 6
+b1110 7
+#150000
+b111 (
+b111 N
+1'
+1!
+b100000 4
+b100000 9
+b1111 6
+b1111 7
+#160000
+b0 (
+b0 N
+1'
+0!
+b1 3
+b1 8
+b10000 6
+b10000 7
+#170000
+1#
+1$
+1!
+1'
+b10 3
+b10 8
+b0 4
+b0 9
+b11 5
+b11 :
+b10001 6
+b10001 7
+#180000
+1"
+1'
+0#
+0$
+0!
+b100011 5
+b100011 :
+b10010 6
+b10010 7
+#190000
+0'
+0"
+b0 3
+b0 8
+b11 5
+b11 :
+b10011 6
+b10011 7
+#200000
+b1 3
+b1 8
+b100011 5
+b100011 :
+b10100 6
+b10100 7
+#210000
+b1 (
+b1 N
+1&
+b0 3
+b0 8
+b1100011 5
+b1100011 :
+b10101 6
+b10101 7
+#220000
+b1 (
+b1 N
+1&
+b1 3
+b1 8
+b10110 6
+b10110 7
+#230000
+b1 (
+b1 N
+1&
+b100 3
+b100 8
+b10111 6
+b10111 7
+#240000
+b1 (
+b1 N
+1&
+b101 3
+b101 8
+b11000 6
+b11000 7
+#250000
+b1 (
+b1 N
+1&
+b110 3
+b110 8
+b11001 6
+b11001 7
+#260000
+b1 (
+b1 N
+1&
+b111 3
+b111 8
+b11010 6
+b11010 7
+#270000
+b1 (
+b1 N
+0&
+b10 3
+b10 8
+b11011 6
+b11011 7
+#280000
+1%
+1!
+b0 (
+b0 N
+b0 3
+b0 8
+b1101111 5
+b1101111 :
+b11100 6
+b11100 7
+#290000
+1'
+1%
+1!
+b1100111 5
+b1100111 :
+b11101 6
+b11101 7
+#300000
+0%
+0'
+0!
+b1 3
+b1 8
+b11110 6
+b11110 7
+#310000
+1!
+b0 3
+b0 8
+b110111 5
+b110111 :
+b11111 6
+b11111 7
+#320000
+1!
+b10111 5
+b10111 :
+b100000 6
+b100000 7
+#330000
+0!
+b1111111 5
+b1111111 :
+b100001 6
+b100001 7
+#340000
+b100010 6
+b100010 7

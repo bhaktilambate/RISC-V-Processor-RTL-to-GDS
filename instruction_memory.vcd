@@ -1,0 +1,66 @@
+$date
+	Thu Dec  3 13:53:48 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module instruction_memory_tb $end
+$var wire 32 ! instruction [31:0] $end
+$var reg 32 " address [31:0] $end
+$var integer 32 # pass_count [31:0] $end
+$var integer 32 $ total_count [31:0] $end
+$scope module dut $end
+$var wire 32 % address [31:0] $end
+$var parameter 32 & DEPTH $end
+$var reg 32 ' instruction [31:0] $end
+$var integer 32 ( i [31:0] $end
+$upscope $end
+$scope task check_result $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b10000 &
+$end
+#0
+$dumpvars
+b10000 (
+b10011 '
+b0 %
+b0 $
+b0 #
+b0 "
+b10011 !
+$end
+#10000
+b100 "
+b100 %
+b1 #
+b1 $
+#20000
+b1000 "
+b1000 %
+b10 #
+b10 $
+#30000
+b10 "
+b10 %
+b11 #
+b11 $
+#40000
+b100000000 "
+b100000000 %
+b100 #
+b100 $
+#50000
+b111100 "
+b111100 %
+b101 #
+b101 $
+#60000
+b110 #
+b110 $
